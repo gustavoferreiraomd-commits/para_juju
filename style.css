@@ -133,3 +133,71 @@ cursor:pointer;
 transform:scale(1.05);
 box-shadow:0 15px 35px rgba(255,105,180,.5);
 }
+
+/* ========================= */
+/* 📱 MOBILE MODE */
+/* ========================= */
+@media (max-width: 768px){
+
+.screen{
+padding:25px;
+}
+
+h1{
+font-size:22px;
+}
+
+h2{
+font-size:18px;
+}
+
+p{
+font-size:14px;
+line-height:1.5;
+}
+
+.main-btn, button{
+padding:12px 20px;
+font-size:16px;
+border-radius:25px;
+}
+
+input{
+width:100%;
+max-width:280px;
+}
+
+.chest{
+font-size:45px;
+margin:15px;
+}
+
+#heartsContainer{
+grid-template-columns: repeat(4, 1fr);
+gap:10px;
+}
+
+.heart{
+font-size:30px;
+}
+
+.gallery{
+grid-template-columns: repeat(2, 1fr);
+gap:15px;
+}
+
+.gallery img{
+height:160px;
+border-radius:15px;
+}
+
+.final-content{
+padding:25px;
+width:95%;
+}
+
+.love-text{
+font-size:14px;
+}
+
+}
